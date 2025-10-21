@@ -1,0 +1,361 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Navbar */
+header {
+    background-color: #111;
+    padding: 15px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    justify-content: right;
+}
+.logo span {
+    color: #c49b63;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #c49b63;
+}
+
+/* Hero Section */
+.hero {
+    background: url(1.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 80px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    line-height: 1.2;
+}
+.hero-content span {
+    color: #c49b63;
+}
+.hero-content p {
+    margin: 20px 0;
+    max-width: 400px;
+}
+.btn {
+    background-color: #c49b63;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Tentang Kami */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 100px 80px;
+}
+.about img {
+    width: 400px;
+    border-radius: 10px;
+}
+.about-text {
+    max-width: 500px;
+}
+.about-text h2 {
+    margin-bottom: 15px;
+    color: #c49b63;
+}
+
+/* Menu */
+.menu {
+    text-align: center;
+    padding: 100px 50px;
+}
+.menu h2 span {
+    color: #c49b63;
+}
+.menu-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+.menu-item img {
+    width: 100%;
+    border-radius: 50%;
+}
+.menu-item h3 {
+    margin-top: 10px;
+    font-weight: 600;
+}
+.menu-item p {
+    color: #c49b63;
+}
+
+/* Kontak */
+.contact {
+    text-align: center;
+    padding: 100px 50px;
+}
+.contact h2 span {
+    color: #c49b63;
+}
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 40px;
+}
+.contact form {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact input, .contact textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+.contact button {
+    background-color: #c49b63;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+    color: #999;
+}
+/* ======= Global Style ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ======= Navbar ======= */
+header {
+  background: #111;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  width: 100%;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.logo span {
+  color: #d7a86e;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d7a86e;
+}
+
+.icons i {
+  color: #fff;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* ======= Tentang Kami ======= */
+.tentang {
+  background-color: #0a0a0a;
+  padding: 80px 0;
+}
+
+.tentang .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.tentang h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.tentang h2 span {
+  color: #d7a86e;
+}
+
+.tentang .content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.tentang .image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.tentang .text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.tentang .text h3 {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.tentang .text p {
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.tentang .founder {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-top: 15px;
+  object-fit: cover;
+}
+
+/* ======= Footer ======= */
+footer {
+  background-color: #b88b4a; /* warna coklat keemasan */
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.socials a {
+  color: white;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.socials a:hover {
+  color: #222;
+}
+
+.footer-nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-nav a:hover {
+  text-decoration: underline;
+}
+
+footer p {
+  font-size: 14px;
+  color: #fff;
+}
+
+footer span {
+  color: #222;
+  font-weight: bold;
+}
+
+/* ======= Responsif ======= */
+@media (max-width: 768px) {
+  .tentang .content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .tentang .image img {
+    margin-bottom: 30px;
+  }
+}
